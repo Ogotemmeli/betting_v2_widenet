@@ -1,410 +1,431 @@
 # 🏟️ Report Analisi Multi-Sport
-**Generato:** 2026-12-04 18:48 UTC
+**Generato:** 2026-12-05 18:40 UTC
 
 **Bankroll:** €1000 | **Sport:** Calcio, Tennis, Basket, Hockey
 
-**Dati:** 465 record da 10 leghe attive | API calls: 18
+**Dati:** 441 record da 10 leghe attive | API calls: 18
 
 ---
 ## 📊 Riepilogo per sport
 
 | Sport | Arbitraggi | Value bet | Miglior margine |
 |-------|-----------|-----------|----------------|
-| Calcio | 30 | 0 | 2.60% arb |
+| Calcio | 31 | 3 | 4.24% arb |
 | Tennis | 0 | 0 | — |
 | Basket | 0 | 0 | — |
-| Hockey | 0 | 15 | 21.5% edge |
+| Hockey | 1 | 12 | 5.87% arb |
 
 ---
 ## 🎯 Arbitraggi (Sure Bet)
 
-### #1 — Lille vs Auxerre
-- **Sport:** Calcio | **Lega:** Ligue 1 - France
-- **Mercato:** h2h | **Inizio:** 2026-12-05T16:15:00Z
-- **Margine:** 2.60% (€26.04 su €1000)
-- **Book freschi:** 39
+### #1 — Anaheim Ducks vs Winnipeg Jets
+- **Sport:** Hockey | **Lega:** NHL
+- **Mercato:** totals | **Inizio:** 2026-12-07T01:10:00Z
+- **Margine:** 5.87% (€58.69 su €1000)
+- **Book freschi:** 7
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Lille | LeoVegas (SE) | 1.53 | 67.1% | €671.07 |
-| Auxerre | Smarkets | 8.60 | 11.9% | €119.39 |
-| Draw | Betfair | 4.90 | 20.9% | €209.54 |
+| Under 6.5 | 888sport | 2.15 | 49.4% | €494.12 |
+| Over 6.5 | 1xBet | 2.10 | 50.6% | €505.88 |
 
-### #2 — TSG Hoffenheim vs Bayern Munich
-- **Sport:** Calcio | **Lega:** Bundesliga - Germany
-- **Mercato:** h2h | **Inizio:** 2026-12-13T16:30:00Z
-- **Margine:** 2.24% (€22.42 su €1000)
-- **Book freschi:** 31
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Draw | Unibet (SE) | 5.60 | 18.3% | €182.67 |
-| TSG Hoffenheim | Unibet (SE) | 6.50 | 15.7% | €157.37 |
-| Bayern Munich | 1xBet | 1.55 | 66.0% | €659.96 |
-
-### #3 — Villarreal vs Real Sociedad
+### #2 — Villarreal vs Real Sociedad
 - **Sport:** Calcio | **Lega:** La Liga - Spain
 - **Mercato:** h2h | **Inizio:** 2026-12-05T17:30:00Z
-- **Margine:** 1.56% (€15.63 su €1000)
-- **Book freschi:** 38
+- **Margine:** 4.24% (€42.42 su €1000)
+- **Book freschi:** 33
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Real Sociedad | 1xBet | 4.00 | 25.4% | €253.97 |
-| Draw | 1xBet | 4.41 | 23.0% | €230.36 |
-| Villarreal | Smarkets | 1.97 | 51.6% | €515.67 |
+| Villarreal | BoyleSports | 2.38 | 43.9% | €438.78 |
+| Draw | Sky Bet | 3.00 | 34.8% | €348.10 |
+| Real Sociedad | Betfair | 4.90 | 21.3% | €213.12 |
 
-### #4 — Tottenham Hotspur vs Arsenal
-- **Sport:** Calcio | **Lega:** EPL
-- **Mercato:** h2h | **Inizio:** 2026-12-06T16:30:00Z
-- **Margine:** 1.27% (€12.70 su €1000)
-- **Book freschi:** 41
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Tottenham Hotspur | Matchbook | 4.30 | 23.6% | €235.55 |
-| Draw | 1xBet | 3.65 | 27.8% | €277.50 |
-| Arsenal | 1xBet | 2.08 | 48.7% | €486.95 |
-
-### #5 — Bournemouth vs Hull City
-- **Sport:** Calcio | **Lega:** EPL
-- **Mercato:** h2h | **Inizio:** 2026-12-05T15:00:00Z
-- **Margine:** 1.25% (€12.50 su €1000)
+### #3 — Fiorentina vs Cagliari
+- **Sport:** Calcio | **Lega:** Serie A - Italy
+- **Mercato:** h2h | **Inizio:** 2026-12-07T19:45:00Z
+- **Margine:** 1.79% (€17.95 su €1000)
 - **Book freschi:** 42
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Draw | Matchbook | 5.50 | 18.4% | €184.12 |
-| Bournemouth | 1xBet | 1.43 | 70.8% | €708.15 |
-| Hull City | Matchbook | 9.40 | 10.8% | €107.73 |
+| Draw | Unibet (SE) | 4.25 | 24.0% | €239.60 |
+| Fiorentina | Smarkets | 1.76 | 57.9% | €578.57 |
+| Cagliari | Unibet (SE) | 5.60 | 18.2% | €181.84 |
 
-### #6 — Sevilla vs Málaga
+### #4 — Nottingham Forest vs Brighton and Hove Albion
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** h2h | **Inizio:** 2026-12-05T17:30:00Z
+- **Margine:** 1.75% (€17.46 su €1000)
+- **Book freschi:** 35
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Brighton and Hove Albion | Matchbook | 3.05 | 33.4% | €333.69 |
+| Nottingham Forest | Coolbet | 4.33 | 23.5% | €235.05 |
+| Draw | Betfair | 2.36 | 43.1% | €431.26 |
+
+### #5 — TSG Hoffenheim vs Bayern Munich
+- **Sport:** Calcio | **Lega:** Bundesliga - Germany
+- **Mercato:** h2h | **Inizio:** 2026-12-13T16:30:00Z
+- **Margine:** 1.68% (€16.77 su €1000)
+- **Book freschi:** 34
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Bayern Munich | 1xBet | 1.55 | 65.6% | €656.17 |
+| TSG Hoffenheim | Unibet (SE) | 6.40 | 15.9% | €158.92 |
+| Draw | Unibet (SE) | 5.50 | 18.5% | €184.92 |
+
+### #6 — AZ Alkmaar vs SK Sturm Graz
+- **Sport:** Calcio | **Lega:** UEFA Europa League
+- **Mercato:** h2h | **Inizio:** 2026-12-10T17:45:00Z
+- **Margine:** 1.62% (€16.16 su €1000)
+- **Book freschi:** 34
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| SK Sturm Graz | Nordic Bet | 8.00 | 12.7% | €127.05 |
+| AZ Alkmaar | Unibet (NL) | 1.47 | 69.1% | €691.44 |
+| Draw | Smarkets | 5.60 | 18.1% | €181.50 |
+
+### #7 — Auxerre vs Toulouse
+- **Sport:** Calcio | **Lega:** Ligue 1 - France
+- **Mercato:** h2h | **Inizio:** 2026-12-11T19:45:00Z
+- **Margine:** 1.42% (€14.23 su €1000)
+- **Book freschi:** 34
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Toulouse | Unibet (SE) | 2.00 | 50.7% | €507.22 |
+| Auxerre | 1xBet | 4.36 | 23.3% | €232.67 |
+| Draw | 1xBet | 3.90 | 26.0% | €260.11 |
+
+### #8 — Manchester United vs Coventry City
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** h2h | **Inizio:** 2026-12-05T16:35:00Z
+- **Margine:** 1.29% (€12.91 su €1000)
+- **Book freschi:** 6
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Draw | Smarkets | 294.12 | 0.3% | €3.44 |
+| Manchester United | Sky Bet | 1.02 | 99.3% | €993.21 |
+| Coventry City | Smarkets | 303.03 | 0.3% | €3.34 |
+
+### #9 — Hull City vs Tottenham Hotspur
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** h2h | **Inizio:** 2026-12-14T20:00:00Z
+- **Margine:** 1.25% (€12.45 su €1000)
+- **Book freschi:** 32
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Hull City | Unibet (SE) | 5.00 | 20.2% | €202.52 |
+| Tottenham Hotspur | Betfair | 1.82 | 55.6% | €556.38 |
+| Draw | Unibet (SE) | 4.20 | 24.1% | €241.10 |
+
+### #10 — Newcastle United vs Sunderland
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** totals | **Inizio:** 2026-12-06T14:00:00Z
+- **Margine:** 1.22% (€12.20 su €1000)
+- **Book freschi:** 20
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Under 2.5 | 1xBet | 2.05 | 49.4% | €493.83 |
+| Over 2.5 | Matchbook | 2.00 | 50.6% | €506.17 |
+
+### #11 — Sevilla vs Málaga
 - **Sport:** Calcio | **Lega:** La Liga - Spain
 - **Mercato:** h2h | **Inizio:** 2026-12-07T20:00:00Z
 - **Margine:** 1.17% (€11.72 su €1000)
-- **Book freschi:** 37
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Draw | Betfair | 4.90 | 20.6% | €206.50 |
-| Málaga | Smarkets | 8.20 | 12.3% | €123.40 |
-| Sevilla | 1xBet | 1.51 | 67.0% | €670.10 |
-
-### #7 — Fiorentina vs Cagliari
-- **Sport:** Calcio | **Lega:** Serie A - Italy
-- **Mercato:** h2h | **Inizio:** 2026-12-07T19:45:00Z
-- **Margine:** 1.14% (€11.42 su €1000)
-- **Book freschi:** 40
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Fiorentina | Smarkets | 1.74 | 58.1% | €581.35 |
-| Cagliari | Unibet (SE) | 5.60 | 18.1% | €180.63 |
-| Draw | Unibet (SE) | 4.25 | 23.8% | €238.01 |
-
-### #8 — Bayern Munich vs Slavia Praha
-- **Sport:** Calcio | **Lega:** UEFA Champions League
-- **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
-- **Margine:** 1.11% (€11.11 su €1000)
 - **Book freschi:** 38
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Draw | Betfair | 10.00 | 10.1% | €101.12 |
-| Slavia Praha | Betfair | 18.00 | 5.6% | €56.18 |
-| Bayern Munich | GTbets | 1.20 | 84.3% | €842.70 |
+| Sevilla | 1xBet | 1.51 | 67.0% | €670.10 |
+| Málaga | Smarkets | 8.20 | 12.3% | €123.40 |
+| Draw | Betfair | 4.90 | 20.6% | €206.50 |
 
-### #9 — SC Freiburg vs TSG Hoffenheim
-- **Sport:** Calcio | **Lega:** Bundesliga - Germany
-- **Mercato:** h2h | **Inizio:** 2026-12-05T14:30:00Z
-- **Margine:** 1.10% (€10.99 su €1000)
-- **Book freschi:** 40
+### #12 — AS Monaco vs Angers
+- **Sport:** Calcio | **Lega:** Ligue 1 - France
+- **Mercato:** h2h | **Inizio:** 2026-12-05T19:45:00Z
+- **Margine:** 1.10% (€11.05 su €1000)
+- **Book freschi:** 39
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| SC Freiburg | 1xBet | 1.95 | 51.9% | €518.52 |
-| Draw | Smarkets | 4.20 | 24.1% | €240.74 |
-| TSG Hoffenheim | Smarkets | 4.20 | 24.1% | €240.74 |
+| Angers | Smarkets | 13.50 | 7.5% | €74.90 |
+| Draw | Smarkets | 6.60 | 15.3% | €153.21 |
+| AS Monaco | GTbets | 1.31 | 77.2% | €771.89 |
 
-### #10 — Marseille vs Nice
+### #13 — Barcelona vs Manchester City
+- **Sport:** Calcio | **Lega:** UEFA Champions League
+- **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
+- **Margine:** 1.05% (€10.53 su €1000)
+- **Book freschi:** 38
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Barcelona | Smarkets | 1.97 | 51.3% | €513.01 |
+| Draw | Betfair | 4.90 | 20.6% | €206.25 |
+| Manchester City | Unibet (NL) | 3.60 | 28.1% | €280.73 |
+
+### #14 — Real Madrid vs CA Osasuna
+- **Sport:** Calcio | **Lega:** La Liga - Spain
+- **Mercato:** h2h | **Inizio:** 2026-12-13T20:00:00Z
+- **Margine:** 1.04% (€10.37 su €1000)
+- **Book freschi:** 29
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Draw | Unibet (SE) | 10.50 | 9.6% | €96.24 |
+| Real Madrid | 1xBet | 1.19 | 84.9% | €849.14 |
+| CA Osasuna | 1xBet | 18.50 | 5.5% | €54.62 |
+
+### #15 — Marseille vs Nice
 - **Sport:** Calcio | **Lega:** Ligue 1 - France
 - **Mercato:** h2h | **Inizio:** 2026-12-06T19:45:00Z
-- **Margine:** 1.09% (€10.92 su €1000)
+- **Margine:** 0.96% (€9.62 su €1000)
 - **Book freschi:** 39
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Marseille | Betfair | 2.06 | 49.1% | €490.80 |
-| Nice | Unibet (SE) | 3.85 | 26.3% | €262.61 |
-| Draw | Unibet (SE) | 4.10 | 24.7% | €246.60 |
+| Nice | Unibet (SE) | 3.75 | 26.9% | €269.26 |
+| Marseille | Betfair | 2.10 | 48.1% | €480.82 |
+| Draw | 1xBet | 4.04 | 25.0% | €249.93 |
 
-### #11 — Atlético Madrid vs Real Betis
-- **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-06T20:00:00Z
-- **Margine:** 1.07% (€10.69 su €1000)
-- **Book freschi:** 37
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Draw | Smarkets | 4.80 | 21.1% | €210.58 |
-| Atlético Madrid | 1xBet | 1.66 | 60.9% | €608.92 |
-| Real Betis | Smarkets | 5.60 | 18.1% | €180.50 |
-
-### #12 — Bayer Leverkusen vs Borussia Monchengladbach
-- **Sport:** Calcio | **Lega:** Bundesliga - Germany
-- **Mercato:** h2h | **Inizio:** 2026-12-05T14:30:00Z
-- **Margine:** 1.03% (€10.35 su €1000)
-- **Book freschi:** 40
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Borussia Monchengladbach | Unibet (NL) | 10.50 | 9.6% | €96.23 |
-| Draw | Unibet (NL) | 6.75 | 15.0% | €149.70 |
-| Bayer Leverkusen | Smarkets | 1.34 | 75.4% | €754.07 |
-
-### #13 — Toulouse vs Paris Saint Germain
-- **Sport:** Calcio | **Lega:** Ligue 1 - France
-- **Mercato:** h2h | **Inizio:** 2026-12-04T19:45:00Z
-- **Margine:** 1.03% (€10.34 su €1000)
-- **Book freschi:** 39
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Toulouse | LeoVegas (SE) | 7.50 | 13.5% | €134.73 |
-| Paris Saint Germain | 1xBet | 1.49 | 67.8% | €678.15 |
-| Draw | LeoVegas (SE) | 5.40 | 18.7% | €187.12 |
-
-### #14 — Real Sociedad vs Torreense
-- **Sport:** Calcio | **Lega:** UEFA Europa League
-- **Mercato:** h2h | **Inizio:** 2026-12-10T20:00:00Z
-- **Margine:** 0.99% (€9.92 su €1000)
-- **Book freschi:** 34
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Real Sociedad | 1xBet | 1.26 | 80.2% | €801.60 |
-| Torreense | Paddy Power | 14.00 | 7.2% | €72.14 |
-| Draw | Unibet (NL) | 8.00 | 12.6% | €126.25 |
-
-### #15 — Augsburg vs 1. FC Köln
-- **Sport:** Calcio | **Lega:** Bundesliga - Germany
-- **Mercato:** h2h | **Inizio:** 2026-12-05T14:30:00Z
-- **Margine:** 0.85% (€8.52 su €1000)
-- **Book freschi:** 40
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Draw | Smarkets | 4.20 | 24.0% | €240.14 |
-| Augsburg | 1xBet | 2.12 | 47.6% | €475.75 |
-| 1. FC Köln | Matchbook | 3.55 | 28.4% | €284.11 |
-
-### #16 — AS Roma vs Sporting Lisbon
+### #16 — Bayern Munich vs Slavia Praha
 - **Sport:** Calcio | **Lega:** UEFA Champions League
 - **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
-- **Margine:** 0.80% (€8.04 su €1000)
+- **Margine:** 0.95% (€9.52 su €1000)
 - **Book freschi:** 38
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| AS Roma | GTbets | 1.65 | 61.1% | €610.97 |
-| Draw | Betfair | 4.90 | 20.6% | €205.74 |
-| Sporting Lisbon | Betfred (UK) | 5.50 | 18.3% | €183.29 |
+| Bayern Munich | GTbets | 1.20 | 84.1% | €841.35 |
+| Slavia Praha | Nordic Bet | 17.50 | 5.8% | €57.69 |
+| Draw | Betfair | 10.00 | 10.1% | €100.96 |
 
-### #17 — Lyon vs Union Saint-Gilloise
-- **Sport:** Calcio | **Lega:** UEFA Europa League
-- **Mercato:** h2h | **Inizio:** 2026-12-10T20:00:00Z
-- **Margine:** 0.79% (€7.93 su €1000)
-- **Book freschi:** 34
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Lyon | Betfair | 2.26 | 44.6% | €446.01 |
-| Draw | Unibet (SE) | 3.85 | 26.2% | €261.82 |
-| Union Saint-Gilloise | Unibet (SE) | 3.45 | 29.2% | €292.17 |
-
-### #18 — Levante vs Alavés
-- **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-12T13:00:00Z
-- **Margine:** 0.79% (€7.92 su €1000)
-- **Book freschi:** 28
+### #17 — Venezia vs Sassuolo
+- **Sport:** Calcio | **Lega:** Serie A - Italy
+- **Mercato:** h2h | **Inizio:** 2026-12-07T17:30:00Z
+- **Margine:** 0.94% (€9.44 su €1000)
+- **Book freschi:** 42
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Alavés | Betfair | 2.86 | 35.2% | €352.44 |
-| Draw | 1xBet | 3.57 | 28.2% | €282.35 |
-| Levante | 1xBet | 2.76 | 36.5% | €365.21 |
+| Sassuolo | Smarkets | 3.55 | 28.4% | €284.38 |
+| Venezia | 1xBet | 2.28 | 44.3% | €442.78 |
+| Draw | Unibet (SE) | 3.70 | 27.3% | €272.85 |
 
-### #19 — Getafe vs Valencia
+### #18 — Athletic Bilbao vs Real Madrid
 - **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-06T17:30:00Z
-- **Margine:** 0.78% (€7.75 su €1000)
+- **Mercato:** h2h | **Inizio:** 2026-12-06T15:15:00Z
+- **Margine:** 0.92% (€9.21 su €1000)
 - **Book freschi:** 38
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Valencia | Smarkets | 3.40 | 29.6% | €296.41 |
-| Draw | 1xBet | 3.16 | 31.9% | €318.93 |
-| Getafe | Smarkets | 2.62 | 38.5% | €384.66 |
+| Draw | Betfair | 5.00 | 20.2% | €201.86 |
+| Athletic Bilbao | Betfair Sportsbook | 6.50 | 15.5% | €155.28 |
+| Real Madrid | Smarkets | 1.57 | 64.3% | €642.86 |
 
-### #20 — Werder Bremen vs Bayer Leverkusen
+### #19 — Coventry City vs Aston Villa
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** h2h | **Inizio:** 2026-12-13T16:30:00Z
+- **Margine:** 0.89% (€8.87 su €1000)
+- **Book freschi:** 32
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Draw | 1xBet | 3.96 | 25.5% | €254.79 |
+| Aston Villa | Betfair | 2.06 | 49.0% | €489.78 |
+| Coventry City | Unibet (NL) | 3.95 | 25.5% | €255.43 |
+
+### #20 — Newcastle United vs Sunderland
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** h2h | **Inizio:** 2026-12-06T14:00:00Z
+- **Margine:** 0.80% (€7.99 su €1000)
+- **Book freschi:** 42
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Newcastle United | Matchbook | 1.87 | 53.9% | €539.07 |
+| Sunderland | Unibet (NL) | 4.90 | 20.6% | €205.73 |
+| Draw | Unibet (NL) | 3.95 | 25.5% | €255.20 |
+
+### #21 — Werder Bremen vs Bayer Leverkusen
 - **Sport:** Calcio | **Lega:** Bundesliga - Germany
 - **Mercato:** h2h | **Inizio:** 2026-12-13T18:30:00Z
 - **Margine:** 0.75% (€7.52 su €1000)
-- **Book freschi:** 31
+- **Book freschi:** 34
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
 | Werder Bremen | Unibet (SE) | 3.70 | 27.2% | €272.32 |
-| Draw | 1xBet | 4.31 | 23.4% | €233.78 |
 | Bayer Leverkusen | 1xBet | 2.04 | 49.4% | €493.91 |
+| Draw | 1xBet | 4.31 | 23.4% | €233.78 |
 
-### #21 — Genoa vs Torino
+### #22 — Genoa vs Torino
 - **Sport:** Calcio | **Lega:** Serie A - Italy
 - **Mercato:** h2h | **Inizio:** 2026-12-06T11:30:00Z
-- **Margine:** 0.75% (€7.49 su €1000)
+- **Margine:** 0.75% (€7.48 su €1000)
 - **Book freschi:** 42
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Genoa | Betfair | 2.36 | 42.7% | €426.93 |
+| Genoa | Betfair | 2.34 | 43.1% | €430.57 |
 | Draw | Unibet (SE) | 3.35 | 30.1% | €300.76 |
-| Torino | Smarkets | 3.70 | 27.2% | €272.31 |
+| Torino | Smarkets | 3.75 | 26.9% | €268.68 |
 
-### #22 — Alavés vs Espanyol
+### #23 — Tottenham Hotspur vs Arsenal
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** totals | **Inizio:** 2026-12-06T16:30:00Z
+- **Margine:** 0.74% (€7.39 su €1000)
+- **Book freschi:** 20
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Under 2.5 | 1xBet | 2.03 | 49.6% | €496.28 |
+| Over 2.5 | Matchbook | 2.00 | 50.4% | €503.72 |
+
+### #24 — Juventus vs Udinese
+- **Sport:** Calcio | **Lega:** Serie A - Italy
+- **Mercato:** h2h | **Inizio:** 2026-12-06T17:00:00Z
+- **Margine:** 0.71% (€7.13 su €1000)
+- **Book freschi:** 42
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Udinese | Unibet (SE) | 8.50 | 11.8% | €118.49 |
+| Draw | Unibet (SE) | 4.90 | 20.6% | €205.55 |
+| Juventus | Smarkets | 1.49 | 67.6% | €675.96 |
+
+### #25 — Everton vs Fulham
+- **Sport:** Calcio | **Lega:** EPL
+- **Mercato:** totals | **Inizio:** 2026-12-06T14:00:00Z
+- **Margine:** 0.69% (€6.95 su €1000)
+- **Book freschi:** 20
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Under 2.5 | 1xBet | 1.97 | 51.1% | €511.17 |
+| Over 2.5 | Matchbook | 2.06 | 48.9% | €488.83 |
+
+### #26 — Barcelona vs Celta Vigo
 - **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-04T20:00:00Z
-- **Margine:** 0.67% (€6.66 su €1000)
+- **Mercato:** h2h | **Inizio:** 2026-12-05T20:00:00Z
+- **Margine:** 0.67% (€6.72 su €1000)
 - **Book freschi:** 38
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Alavés | Unibet (SE) | 2.02 | 49.8% | €498.37 |
-| Espanyol | Smarkets | 4.60 | 21.9% | €218.85 |
-| Draw | 1xBet | 3.56 | 28.3% | €282.78 |
+| Celta Vigo | BetOnline.ag | 16.00 | 6.3% | €62.92 |
+| Barcelona | 1xBet | 1.22 | 82.5% | €825.21 |
+| Draw | Smarkets | 9.00 | 11.2% | €111.86 |
 
-### #23 — Arsenal vs Real Madrid
+### #27 — Levante vs Alavés
+- **Sport:** Calcio | **Lega:** La Liga - Spain
+- **Mercato:** h2h | **Inizio:** 2026-12-12T13:00:00Z
+- **Margine:** 0.66% (€6.60 su €1000)
+- **Book freschi:** 33
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Draw | 1xBet | 3.57 | 28.2% | €281.97 |
+| Alavés | Betfair | 2.86 | 35.2% | €351.97 |
+| Levante | Unibet (SE) | 2.75 | 36.6% | €366.05 |
+
+### #28 — AS Roma vs Sporting Lisbon
 - **Sport:** Calcio | **Lega:** UEFA Champions League
-- **Mercato:** h2h | **Inizio:** 2026-12-09T20:00:00Z
-- **Margine:** 0.63% (€6.26 su €1000)
+- **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
+- **Margine:** 0.65% (€6.47 su €1000)
+- **Book freschi:** 38
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Sporting Lisbon | Smarkets | 5.80 | 17.4% | €173.54 |
+| Draw | Betfair | 5.00 | 20.1% | €201.30 |
+| AS Roma | 1xBet | 1.61 | 62.5% | €625.16 |
+
+### #29 — Atlético Madrid vs Real Betis
+- **Sport:** Calcio | **Lega:** La Liga - Spain
+- **Mercato:** h2h | **Inizio:** 2026-12-06T20:00:00Z
+- **Margine:** 0.62% (€6.25 su €1000)
 - **Book freschi:** 37
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Draw | Matchbook | 4.30 | 23.4% | €234.02 |
-| Real Madrid | Unibet (NL) | 3.10 | 32.5% | €324.61 |
-| Arsenal | Unibet (NL) | 2.28 | 44.1% | €441.36 |
+| Real Betis | Smarkets | 5.60 | 18.0% | €179.70 |
+| Atlético Madrid | 1xBet | 1.66 | 60.6% | €606.20 |
+| Draw | Smarkets | 4.70 | 21.4% | €214.10 |
 
-### #24 — CA Osasuna vs Elche CF
-- **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-06T13:00:00Z
-- **Margine:** 0.59% (€5.93 su €1000)
-- **Book freschi:** 38
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| CA Osasuna | 1xBet | 2.10 | 47.9% | €479.03 |
-| Draw | Betfair | 3.65 | 27.6% | €275.61 |
-| Elche CF | Betfair | 4.10 | 24.5% | €245.36 |
-
-### #25 — Rayo Vallecano vs Levante
-- **Sport:** Calcio | **Lega:** La Liga - Spain
-- **Mercato:** h2h | **Inizio:** 2026-12-05T15:15:00Z
-- **Margine:** 0.57% (€5.70 su €1000)
-- **Book freschi:** 38
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Rayo Vallecano | 1xBet | 1.86 | 54.1% | €540.71 |
-| Draw | Unibet (SE) | 4.10 | 24.5% | €245.30 |
-| Levante | Smarkets | 4.70 | 21.4% | €213.99 |
-
-### #26 — Barcelona vs Manchester City
-- **Sport:** Calcio | **Lega:** UEFA Champions League
-- **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
-- **Margine:** 0.57% (€5.69 su €1000)
-- **Book freschi:** 38
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Barcelona | 1xBet | 1.91 | 52.7% | €526.56 |
-| Draw | Unibet (NL) | 4.90 | 20.5% | €205.25 |
-| Manchester City | Unibet (NL) | 3.75 | 26.8% | €268.19 |
-
-### #27 — Manchester United vs RB Leipzig
-- **Sport:** Calcio | **Lega:** UEFA Champions League
-- **Mercato:** h2h | **Inizio:** 2026-12-08T20:00:00Z
-- **Margine:** 0.55% (€5.54 su €1000)
-- **Book freschi:** 38
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| Manchester United | Smarkets | 2.10 | 47.9% | €478.84 |
-| RB Leipzig | Unibet (SE) | 3.50 | 28.7% | €287.31 |
-| Draw | Smarkets | 4.30 | 23.4% | €233.85 |
-
-### #28 — Leeds United vs Ipswich Town
-- **Sport:** Calcio | **Lega:** EPL
-- **Mercato:** h2h | **Inizio:** 2026-12-05T15:00:00Z
-- **Margine:** 0.55% (€5.46 su €1000)
+### #30 — Napoli vs Lecce
+- **Sport:** Calcio | **Lega:** Serie A - Italy
+- **Mercato:** h2h | **Inizio:** 2026-12-05T19:45:00Z
+- **Margine:** 0.58% (€5.82 su €1000)
 - **Book freschi:** 42
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| Ipswich Town | Matchbook | 7.80 | 12.9% | €128.91 |
-| Leeds United | 1xBet | 1.51 | 66.6% | €665.89 |
-| Draw | Matchbook | 4.90 | 20.5% | €205.20 |
+| Lecce | Unibet (NL) | 9.50 | 10.6% | €105.88 |
+| Napoli | 1xBet | 1.39 | 72.4% | €723.64 |
+| Draw | Smarkets | 5.90 | 17.1% | €170.48 |
 
-### #29 — FC Schalke 04 vs Borussia Dortmund
-- **Sport:** Calcio | **Lega:** Bundesliga - Germany
-- **Mercato:** h2h | **Inizio:** 2026-12-06T14:30:00Z
-- **Margine:** 0.52% (€5.23 su €1000)
-- **Book freschi:** 40
-
-| Esito | Bookmaker | Quota | Stake % | Stake € |
-|-------|-----------|-------|---------|---------|
-| FC Schalke 04 | Betfair | 5.60 | 17.9% | €179.51 |
-| Borussia Dortmund | Unibet (SE) | 1.67 | 60.2% | €601.95 |
-| Draw | Betfair | 4.60 | 21.9% | €218.54 |
-
-### #30 — AS Monaco vs Angers
+### #31 — Paris Saint Germain vs Paris FC
 - **Sport:** Calcio | **Lega:** Ligue 1 - France
-- **Mercato:** h2h | **Inizio:** 2026-12-05T19:45:00Z
-- **Margine:** 0.51% (€5.13 su €1000)
-- **Book freschi:** 39
+- **Mercato:** h2h | **Inizio:** 2026-12-12T16:15:00Z
+- **Margine:** 0.55% (€5.46 su €1000)
+- **Book freschi:** 33
 
 | Esito | Bookmaker | Quota | Stake % | Stake € |
 |-------|-----------|-------|---------|---------|
-| AS Monaco | 1xBet | 1.31 | 76.7% | €767.29 |
-| Draw | Betfair | 6.60 | 15.2% | €152.30 |
-| Angers | Smarkets | 12.50 | 8.0% | €80.41 |
+| Paris FC | LeoVegas (SE) | 6.25 | 16.1% | €160.88 |
+| Draw | Betfair | 5.40 | 18.6% | €186.20 |
+| Paris Saint Germain | Betfair | 1.54 | 65.3% | €652.92 |
+
+### #32 — Getafe vs Valencia
+- **Sport:** Calcio | **Lega:** La Liga - Spain
+- **Mercato:** h2h | **Inizio:** 2026-12-06T17:30:00Z
+- **Margine:** 0.50% (€5.02 su €1000)
+- **Book freschi:** 38
+
+| Esito | Bookmaker | Quota | Stake % | Stake € |
+|-------|-----------|-------|---------|---------|
+| Getafe | Smarkets | 2.82 | 35.6% | €356.40 |
+| Draw | 1xBet | 3.05 | 33.0% | €329.52 |
+| Valencia | Unibet (NL) | 3.20 | 31.4% | €314.08 |
 
 ---
 ## 📈 Value Bet (con diversificazione)
 
 | # | Sport | Match | Esito | Book | Quota | Edge% | Conf | Stake |
 |---|-------|-------|-------|------|-------|-------|-----|-------|
-| 1 | Hockey | Carolina Hurricanes vs To | Toronto Maple L | Unibet (SE) | 4.90 | 21.5% | 🟢 | €14 |
-| 2 | Hockey | Carolina Hurricanes vs To | Toronto Maple L | LeoVegas (SE | 4.90 | 21.5% | 🟢 | €14 |
-| 3 | Hockey | Carolina Hurricanes vs To | Toronto Maple L | Unibet (NL) | 4.80 | 19.0% | 🟢 | €13 |
-| 4 | Hockey | Pittsburgh Penguins vs Ne | Pittsburgh Peng | Unibet (SE) | 3.05 | 15.5% | 🟢 | €19 |
-| 5 | Hockey | Pittsburgh Penguins vs Ne | Pittsburgh Peng | LeoVegas (SE | 3.05 | 15.5% | 🟢 | €19 |
-| 6 | Hockey | Minnesota Wild vs Philade | Philadelphia Fl | 1xBet | 4.17 | 15.4% | 🟢 | €12 |
-| 7 | Hockey | Boston Bruins vs Detroit  | Detroit Red Win | Unibet (SE) | 3.30 | 15.2% | 🟢 | €17 |
-| 8 | Hockey | Boston Bruins vs Detroit  | Detroit Red Win | LeoVegas (SE | 3.30 | 15.2% | 🟢 | €17 |
-| 9 | Hockey | Vegas Golden Knights vs W | Winnipeg Jets | LeoVegas (SE | 3.30 | 14.6% | 🟢 | €16 |
-| 10 | Hockey | Vegas Golden Knights vs W | Winnipeg Jets | Unibet (SE) | 3.30 | 14.6% | 🟢 | €16 |
-| 11 | Hockey | Nashville Predators vs Co | Columbus Blue J | 1xBet | 2.92 | 13.7% | 🟢 | €18 |
-| 12 | Hockey | Pittsburgh Penguins vs Ne | Pittsburgh Peng | Unibet (NL) | 3.00 | 13.6% | 🟢 | €17 |
-| 13 | Hockey | Minnesota Wild vs Philade | Philadelphia Fl | Marathon Bet | 4.10 | 13.5% | 🟢 | €11 |
-| 14 | Hockey | Minnesota Wild vs Philade | Philadelphia Fl | Unibet (SE) | 4.10 | 13.5% | 🟢 | €11 |
-| 15 | Hockey | Minnesota Wild vs Philade | Philadelphia Fl | LeoVegas (SE | 4.10 | 13.5% | 🟢 | €11 |
+| 1 | Hockey | Montréal Canadiens vs Flo | Montréal Canadi | MyBookie.ag | 2.80 | 19.0% | 🟢 | €26 |
+| 2 | Hockey | Chicago Blackhawks vs Edm | Chicago Blackha | 1xBet | 3.73 | 16.3% | 🟢 | €15 |
+| 3 | Hockey | Chicago Blackhawks vs Edm | Chicago Blackha | Marathon Bet | 3.68 | 14.8% | 🟢 | €14 |
+| 4 | Hockey | Pittsburgh Penguins vs Sa | San Jose Sharks | 1xBet | 2.89 | 13.7% | 🟢 | €18 |
+| 5 | Hockey | Nashville Predators vs Co | Nashville Preda | 1xBet | 2.30 | 13.0% | 🟢 | €25 |
+| 6 | Hockey | Nashville Predators vs Co | Nashville Preda | Marathon Bet | 2.30 | 13.0% | 🟢 | €25 |
+| 7 | Hockey | Nashville Predators vs Co | Nashville Preda | Unibet (SE) | 2.28 | 12.0% | 🟢 | €23 |
+| 8 | Hockey | Nashville Predators vs Co | Nashville Preda | LeoVegas (SE | 2.28 | 12.0% | 🟢 | €23 |
+| 9 | Hockey | Pittsburgh Penguins vs Ne | New Jersey Devi | 1xBet | 2.28 | 11.9% | 🟢 | €23 |
+| 10 | Hockey | Pittsburgh Penguins vs Sa | San Jose Sharks | Marathon Bet | 2.84 | 11.7% | 🟢 | €16 |
+| 11 | Hockey | Montréal Canadiens vs Ott | Montréal Canadi | 1xBet | 2.45 | 11.6% | 🟢 | €20 |
+| 12 | Hockey | Boston Bruins vs Detroit  | Detroit Red Win | Betway | 3.20 | 11.3% | 🟢 | €13 |
+| 13 | Calcio | Parma vs Fiorentina | Parma | Betfred (UK) | 5.00 | 11.2% | 🟢 | €7 |
+| 14 | Calcio | Parma vs Fiorentina | Parma | Unibet (NL) | 5.00 | 11.2% | 🟢 | €7 |
+| 15 | Calcio | Parma vs Fiorentina | Parma | 1xBet | 4.99 | 11.0% | 🟢 | €7 |
 
 _Top 15 su 15 (filtrate per correlazione e limiti)._
 
 ---
 ## 🔄 Diversificazione portafoglio
 
-- **Hockey**: █████████████████████████████████ 100% (€223)
+- **Hockey**: ██████████████████████████████░░░ 92% (€242)
+- **Calcio**: ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 8% (€21)
 
 ---
 ## ⚠️ Disclaimer
