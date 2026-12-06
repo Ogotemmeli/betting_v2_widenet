@@ -1,162 +1,28 @@
 {
-  "timestamp": "2026-12-05 18:40 UTC",
-  "arbitrages_found": 32,
+  "timestamp": "2026-12-06 18:35 UTC",
+  "arbitrages_found": 25,
   "value_bets_found": 15,
   "by_sport": {
     "soccer": {
-      "arbs": 31,
-      "vbs": 3
+      "arbs": 23,
+      "vbs": 0
     },
     "tennis": {
       "arbs": 0,
       "vbs": 0
     },
     "basketball": {
-      "arbs": 0,
-      "vbs": 0
+      "arbs": 1,
+      "vbs": 8
     },
     "hockey": {
       "arbs": 1,
-      "vbs": 12
+      "vbs": 7
     }
   },
-  "best_arb_margin": 5.869,
-  "best_value_edge": 18.97,
+  "best_arb_margin": 1.677,
+  "best_value_edge": 22.19,
   "arbitrages": [
-    {
-      "type": "ARBITRAGE",
-      "event_id": "58e8095f55f85cef7bb391345102317a",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Anaheim Ducks vs Winnipeg Jets",
-      "commence": "2026-12-07T01:10:00Z",
-      "market": "totals",
-      "margin_pct": 5.869,
-      "implied_probability_sum": 0.94131,
-      "guaranteed_profit": 58.69,
-      "stakes": {
-        "Under 6.5": {
-          "bookmaker": "888sport",
-          "odds": 2.15,
-          "stake_pct": 49.41,
-          "stake_amount": 494.12
-        },
-        "Over 6.5": {
-          "bookmaker": "1xBet",
-          "odds": 2.1,
-          "stake_pct": 50.59,
-          "stake_amount": 505.88
-        }
-      },
-      "num_bookmakers_checked": 7,
-      "fresh_bookmakers": 7,
-      "found_at": "2026-12-05T18:40:30.743669+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "378d4432ce400c83859123281c1189de",
-      "sport": "soccer",
-      "league": "La Liga - Spain",
-      "match": "Villarreal vs Real Sociedad",
-      "commence": "2026-12-05T17:30:00Z",
-      "market": "h2h",
-      "margin_pct": 4.242,
-      "implied_probability_sum": 0.95758,
-      "guaranteed_profit": 42.42,
-      "stakes": {
-        "Villarreal": {
-          "bookmaker": "BoyleSports",
-          "odds": 2.38,
-          "stake_pct": 43.88,
-          "stake_amount": 438.78
-        },
-        "Draw": {
-          "bookmaker": "Sky Bet",
-          "odds": 3.0,
-          "stake_pct": 34.81,
-          "stake_amount": 348.1
-        },
-        "Real Sociedad": {
-          "bookmaker": "Betfair",
-          "odds": 4.9,
-          "stake_pct": 21.31,
-          "stake_amount": 213.12
-        }
-      },
-      "num_bookmakers_checked": 33,
-      "fresh_bookmakers": 33,
-      "found_at": "2026-12-05T18:40:30.709326+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "e14f8c52d44db0f33abb0c108145fb09",
-      "sport": "soccer",
-      "league": "Serie A - Italy",
-      "match": "Fiorentina vs Cagliari",
-      "commence": "2026-12-07T19:45:00Z",
-      "market": "h2h",
-      "margin_pct": 1.795,
-      "implied_probability_sum": 0.98205,
-      "guaranteed_profit": 17.95,
-      "stakes": {
-        "Draw": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 4.25,
-          "stake_pct": 23.96,
-          "stake_amount": 239.6
-        },
-        "Fiorentina": {
-          "bookmaker": "Smarkets",
-          "odds": 1.76,
-          "stake_pct": 57.86,
-          "stake_amount": 578.57
-        },
-        "Cagliari": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 5.6,
-          "stake_pct": 18.18,
-          "stake_amount": 181.84
-        }
-      },
-      "num_bookmakers_checked": 42,
-      "fresh_bookmakers": 42,
-      "found_at": "2026-12-05T18:40:30.706245+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "dfaf905afe62b3d0dbfe1757da362f21",
-      "sport": "soccer",
-      "league": "EPL",
-      "match": "Nottingham Forest vs Brighton and Hove Albion",
-      "commence": "2026-12-05T17:30:00Z",
-      "market": "h2h",
-      "margin_pct": 1.746,
-      "implied_probability_sum": 0.98254,
-      "guaranteed_profit": 17.46,
-      "stakes": {
-        "Brighton and Hove Albion": {
-          "bookmaker": "Matchbook",
-          "odds": 3.05,
-          "stake_pct": 33.37,
-          "stake_amount": 333.69
-        },
-        "Nottingham Forest": {
-          "bookmaker": "Coolbet",
-          "odds": 4.33,
-          "stake_pct": 23.5,
-          "stake_amount": 235.05
-        },
-        "Draw": {
-          "bookmaker": "Betfair",
-          "odds": 2.36,
-          "stake_pct": 43.13,
-          "stake_amount": 431.26
-        }
-      },
-      "num_bookmakers_checked": 35,
-      "fresh_bookmakers": 35,
-      "found_at": "2026-12-05T18:40:30.698373+00:00"
-    },
     {
       "type": "ARBITRAGE",
       "event_id": "5f1e91629baa58dae637cf7083427401",
@@ -175,234 +41,374 @@
           "stake_pct": 65.62,
           "stake_amount": 656.17
         },
-        "TSG Hoffenheim": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 6.4,
-          "stake_pct": 15.89,
-          "stake_amount": 158.92
-        },
         "Draw": {
           "bookmaker": "Unibet (SE)",
           "odds": 5.5,
           "stake_pct": 18.49,
           "stake_amount": 184.92
+        },
+        "TSG Hoffenheim": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 6.4,
+          "stake_pct": 15.89,
+          "stake_amount": 158.92
         }
       },
-      "num_bookmakers_checked": 34,
-      "fresh_bookmakers": 34,
-      "found_at": "2026-12-05T18:40:30.717584+00:00"
+      "num_bookmakers_checked": 37,
+      "fresh_bookmakers": 37,
+      "found_at": "2026-12-06T18:35:12.006056+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "87632464088d5ba058a6778feb2dc1a7",
+      "sport": "soccer",
+      "league": "UEFA Champions League",
+      "match": "Bayern Munich vs Slavia Praha",
+      "commence": "2026-12-08T20:00:00Z",
+      "market": "h2h",
+      "margin_pct": 1.587,
+      "implied_probability_sum": 0.98413,
+      "guaranteed_profit": 15.87,
+      "stakes": {
+        "Bayern Munich": {
+          "bookmaker": "GTbets",
+          "odds": 1.2,
+          "stake_pct": 84.68,
+          "stake_amount": 846.77
+        },
+        "Slavia Praha": {
+          "bookmaker": "Nordic Bet",
+          "odds": 18.0,
+          "stake_pct": 5.65,
+          "stake_amount": 56.45
+        },
+        "Draw": {
+          "bookmaker": "Betfair",
+          "odds": 10.5,
+          "stake_pct": 9.68,
+          "stake_amount": 96.77
+        }
+      },
+      "num_bookmakers_checked": 38,
+      "fresh_bookmakers": 38,
+      "found_at": "2026-12-06T18:35:12.014130+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "e0e928315b7daa85f25d40219a120598",
+      "sport": "soccer",
+      "league": "UEFA Europa League",
+      "match": "Real Sociedad vs Torreense",
+      "commence": "2026-12-10T20:00:00Z",
+      "market": "h2h",
+      "margin_pct": 1.468,
+      "implied_probability_sum": 0.98532,
+      "guaranteed_profit": 14.68,
+      "stakes": {
+        "Torreense": {
+          "bookmaker": "Sky Bet",
+          "odds": 15.0,
+          "stake_pct": 6.77,
+          "stake_amount": 67.66
+        },
+        "Real Sociedad": {
+          "bookmaker": "1xBet",
+          "odds": 1.26,
+          "stake_pct": 80.55,
+          "stake_amount": 805.48
+        },
+        "Draw": {
+          "bookmaker": "Unibet (NL)",
+          "odds": 8.0,
+          "stake_pct": 12.69,
+          "stake_amount": 126.86
+        }
+      },
+      "num_bookmakers_checked": 35,
+      "fresh_bookmakers": 35,
+      "found_at": "2026-12-06T18:35:12.025891+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport": "soccer",
+      "league": "Serie A - Italy",
+      "match": "AC Milan vs Parma",
+      "commence": "2026-12-06T19:45:00Z",
+      "market": "h2h",
+      "margin_pct": 1.327,
+      "implied_probability_sum": 0.98673,
+      "guaranteed_profit": 13.27,
+      "stakes": {
+        "AC Milan": {
+          "bookmaker": "1xBet",
+          "odds": 1.33,
+          "stake_pct": 76.2,
+          "stake_amount": 761.99
+        },
+        "Parma": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 12.0,
+          "stake_pct": 8.45,
+          "stake_amount": 84.45
+        },
+        "Draw": {
+          "bookmaker": "Betfair",
+          "odds": 6.6,
+          "stake_pct": 15.36,
+          "stake_amount": 153.55
+        }
+      },
+      "num_bookmakers_checked": 41,
+      "fresh_bookmakers": 41,
+      "found_at": "2026-12-06T18:35:11.992200+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "8742d72bd33f03a724809542a766f7d4",
+      "sport": "soccer",
+      "league": "UEFA Champions League",
+      "match": "Real Betis vs Como",
+      "commence": "2026-12-09T17:45:00Z",
+      "market": "h2h",
+      "margin_pct": 1.147,
+      "implied_probability_sum": 0.98853,
+      "guaranteed_profit": 11.47,
+      "stakes": {
+        "Como": {
+          "bookmaker": "1xBet",
+          "odds": 2.54,
+          "stake_pct": 39.83,
+          "stake_amount": 398.27
+        },
+        "Draw": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 4.0,
+          "stake_pct": 25.29,
+          "stake_amount": 252.9
+        },
+        "Real Betis": {
+          "bookmaker": "Betfair",
+          "odds": 2.9,
+          "stake_pct": 34.88,
+          "stake_amount": 348.83
+        }
+      },
+      "num_bookmakers_checked": 37,
+      "fresh_bookmakers": 37,
+      "found_at": "2026-12-06T18:35:12.015455+00:00"
     }
   ],
   "value_bets": [
     {
       "type": "VALUE_BET",
-      "event_id": "7ddbb0a2ef1564cbfd54e9ce2e535aab",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Montréal Canadiens vs Florida Panthers",
-      "commence": "2026-12-05T18:08:25Z",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
-      "outcome": "Montréal Canadiens",
-      "bookmaker": "MyBookie.ag",
-      "odds": 2.8,
-      "fair_odds": 2.354,
-      "true_prob_pct": 42.49,
-      "implied_prob_pct": 35.71,
-      "edge_pct": 18.97,
-      "kelly_stake_pct": 2.63,
-      "suggested_stake": 26.35,
-      "expected_value": 18.97,
+      "outcome": "Beşiktaş J.K.",
+      "bookmaker": "Ladbrokes",
+      "odds": 4.0,
+      "fair_odds": 3.273,
+      "true_prob_pct": 30.55,
+      "implied_prob_pct": 25.0,
+      "edge_pct": 22.19,
+      "kelly_stake_pct": 1.85,
+      "suggested_stake": 18.49,
+      "expected_value": 22.19,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.737369+00:00"
+      "found_at": "2026-12-06T18:35:12.032375+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "fc29626a06f77b9446666bdf1a483756",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Chicago Blackhawks vs Edmonton Oilers",
-      "commence": "2026-12-07T00:10:00Z",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
-      "outcome": "Chicago Blackhawks",
+      "outcome": "Beşiktaş J.K.",
+      "bookmaker": "GTbets",
+      "odds": 3.95,
+      "fair_odds": 3.273,
+      "true_prob_pct": 30.55,
+      "implied_prob_pct": 25.32,
+      "edge_pct": 20.67,
+      "kelly_stake_pct": 1.75,
+      "suggested_stake": 17.51,
+      "expected_value": 20.67,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T18:35:12.032405+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
+      "market": "h2h",
+      "outcome": "Beşiktaş J.K.",
       "bookmaker": "1xBet",
-      "odds": 3.73,
-      "fair_odds": 3.207,
-      "true_prob_pct": 31.18,
-      "implied_prob_pct": 26.81,
-      "edge_pct": 16.32,
-      "kelly_stake_pct": 1.49,
-      "suggested_stake": 14.95,
-      "expected_value": 16.32,
+      "odds": 3.89,
+      "fair_odds": 3.273,
+      "true_prob_pct": 30.55,
+      "implied_prob_pct": 25.71,
+      "edge_pct": 18.83,
+      "kelly_stake_pct": 1.63,
+      "suggested_stake": 16.29,
+      "expected_value": 18.83,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.743189+00:00"
+      "found_at": "2026-12-06T18:35:12.032384+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "fc29626a06f77b9446666bdf1a483756",
+      "event_id": "573d9b8ae3e2f618032243b97266ea81",
       "sport": "hockey",
       "league": "NHL",
-      "match": "Chicago Blackhawks vs Edmonton Oilers",
-      "commence": "2026-12-07T00:10:00Z",
+      "match": "Vancouver Canucks vs Washington Capitals",
+      "commence": "2026-12-08T02:10:00Z",
       "market": "h2h",
-      "outcome": "Chicago Blackhawks",
-      "bookmaker": "Marathon Bet",
-      "odds": 3.68,
-      "fair_odds": 3.207,
-      "true_prob_pct": 31.18,
-      "implied_prob_pct": 27.17,
-      "edge_pct": 14.76,
-      "kelly_stake_pct": 1.38,
-      "suggested_stake": 13.77,
-      "expected_value": 14.76,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.743195+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "b844ec87c470bca9d95415c4a378cde7",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Pittsburgh Penguins vs San Jose Sharks",
-      "commence": "2026-12-06T20:10:00Z",
-      "market": "h2h",
-      "outcome": "San Jose Sharks",
-      "bookmaker": "1xBet",
-      "odds": 2.89,
-      "fair_odds": 2.542,
-      "true_prob_pct": 39.34,
-      "implied_prob_pct": 34.6,
-      "edge_pct": 13.69,
-      "kelly_stake_pct": 1.81,
-      "suggested_stake": 18.11,
-      "expected_value": 13.69,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.742742+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Nashville Predators vs Columbus Blue Jackets",
-      "commence": "2026-12-05T19:10:00Z",
-      "market": "h2h",
-      "outcome": "Nashville Predators",
-      "bookmaker": "1xBet",
-      "odds": 2.3,
-      "fair_odds": 2.035,
-      "true_prob_pct": 49.13,
-      "implied_prob_pct": 43.48,
-      "edge_pct": 13.01,
-      "kelly_stake_pct": 2.5,
-      "suggested_stake": 25.01,
-      "expected_value": 13.01,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.738172+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Nashville Predators vs Columbus Blue Jackets",
-      "commence": "2026-12-05T19:10:00Z",
-      "market": "h2h",
-      "outcome": "Nashville Predators",
-      "bookmaker": "Marathon Bet",
-      "odds": 2.3,
-      "fair_odds": 2.035,
-      "true_prob_pct": 49.13,
-      "implied_prob_pct": 43.48,
-      "edge_pct": 13.01,
-      "kelly_stake_pct": 2.5,
-      "suggested_stake": 25.01,
-      "expected_value": 13.01,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.738192+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Nashville Predators vs Columbus Blue Jackets",
-      "commence": "2026-12-05T19:10:00Z",
-      "market": "h2h",
-      "outcome": "Nashville Predators",
-      "bookmaker": "Unibet (SE)",
-      "odds": 2.28,
-      "fair_odds": 2.035,
-      "true_prob_pct": 49.13,
-      "implied_prob_pct": 43.86,
-      "edge_pct": 12.02,
-      "kelly_stake_pct": 2.35,
-      "suggested_stake": 23.48,
-      "expected_value": 12.02,
-      "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.738226+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "6c174497d0013941d3e252f8a10d9ddf",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Nashville Predators vs Columbus Blue Jackets",
-      "commence": "2026-12-05T19:10:00Z",
-      "market": "h2h",
-      "outcome": "Nashville Predators",
+      "outcome": "Vancouver Canucks",
       "bookmaker": "LeoVegas (SE)",
-      "odds": 2.28,
-      "fair_odds": 2.035,
-      "true_prob_pct": 49.13,
-      "implied_prob_pct": 43.86,
-      "edge_pct": 12.02,
-      "kelly_stake_pct": 2.35,
-      "suggested_stake": 23.48,
-      "expected_value": 12.02,
+      "odds": 4.8,
+      "fair_odds": 4.109,
+      "true_prob_pct": 24.34,
+      "implied_prob_pct": 20.83,
+      "edge_pct": 16.82,
+      "kelly_stake_pct": 1.11,
+      "suggested_stake": 11.06,
+      "expected_value": 16.82,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.738239+00:00"
+      "found_at": "2026-12-06T18:35:12.037794+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "e801bea2525f49ff468786f9e634ef23",
+      "event_id": "573d9b8ae3e2f618032243b97266ea81",
       "sport": "hockey",
       "league": "NHL",
-      "match": "Pittsburgh Penguins vs New Jersey Devils",
-      "commence": "2026-12-05T20:10:00Z",
+      "match": "Vancouver Canucks vs Washington Capitals",
+      "commence": "2026-12-08T02:10:00Z",
       "market": "h2h",
-      "outcome": "New Jersey Devils",
-      "bookmaker": "1xBet",
-      "odds": 2.28,
-      "fair_odds": 2.037,
-      "true_prob_pct": 49.1,
-      "implied_prob_pct": 43.86,
-      "edge_pct": 11.94,
-      "kelly_stake_pct": 2.33,
-      "suggested_stake": 23.33,
-      "expected_value": 11.94,
+      "outcome": "Vancouver Canucks",
+      "bookmaker": "Unibet (SE)",
+      "odds": 4.8,
+      "fair_odds": 4.109,
+      "true_prob_pct": 24.34,
+      "implied_prob_pct": 20.83,
+      "edge_pct": 16.82,
+      "kelly_stake_pct": 1.11,
+      "suggested_stake": 11.06,
+      "expected_value": 16.82,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.738671+00:00"
+      "found_at": "2026-12-06T18:35:12.037801+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "b844ec87c470bca9d95415c4a378cde7",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Pittsburgh Penguins vs San Jose Sharks",
-      "commence": "2026-12-06T20:10:00Z",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
-      "outcome": "San Jose Sharks",
+      "outcome": "Beşiktaş J.K.",
       "bookmaker": "Marathon Bet",
-      "odds": 2.84,
-      "fair_odds": 2.542,
-      "true_prob_pct": 39.34,
-      "implied_prob_pct": 35.21,
-      "edge_pct": 11.72,
-      "kelly_stake_pct": 1.59,
-      "suggested_stake": 15.93,
-      "expected_value": 11.72,
+      "odds": 3.82,
+      "fair_odds": 3.273,
+      "true_prob_pct": 30.55,
+      "implied_prob_pct": 26.18,
+      "edge_pct": 16.7,
+      "kelly_stake_pct": 1.48,
+      "suggested_stake": 14.8,
+      "expected_value": 16.7,
       "confidence": "ALTA",
-      "found_at": "2026-12-05T18:40:30.742748+00:00"
+      "found_at": "2026-12-06T18:35:12.032412+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
+      "market": "h2h",
+      "outcome": "Beşiktaş J.K.",
+      "bookmaker": "Unibet (UK)",
+      "odds": 3.8,
+      "fair_odds": 3.273,
+      "true_prob_pct": 30.55,
+      "implied_prob_pct": 26.32,
+      "edge_pct": 16.08,
+      "kelly_stake_pct": 1.44,
+      "suggested_stake": 14.36,
+      "expected_value": 16.08,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T18:35:12.032348+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "573d9b8ae3e2f618032243b97266ea81",
+      "sport": "hockey",
+      "league": "NHL",
+      "match": "Vancouver Canucks vs Washington Capitals",
+      "commence": "2026-12-08T02:10:00Z",
+      "market": "h2h",
+      "outcome": "Vancouver Canucks",
+      "bookmaker": "Unibet (NL)",
+      "odds": 4.75,
+      "fair_odds": 4.109,
+      "true_prob_pct": 24.34,
+      "implied_prob_pct": 21.05,
+      "edge_pct": 15.6,
+      "kelly_stake_pct": 1.04,
+      "suggested_stake": 10.4,
+      "expected_value": 15.6,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T18:35:12.037808+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "9d93c623423eec36efdac5ce24a6d018",
+      "sport": "hockey",
+      "league": "NHL",
+      "match": "New York Rangers vs New Jersey Devils",
+      "commence": "2026-12-08T00:10:00Z",
+      "market": "h2h",
+      "outcome": "New York Rangers",
+      "bookmaker": "LeoVegas (SE)",
+      "odds": 3.1,
+      "fair_odds": 2.685,
+      "true_prob_pct": 37.25,
+      "implied_prob_pct": 32.26,
+      "edge_pct": 15.48,
+      "kelly_stake_pct": 1.84,
+      "suggested_stake": 18.42,
+      "expected_value": 15.48,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T18:35:12.037392+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "9d93c623423eec36efdac5ce24a6d018",
+      "sport": "hockey",
+      "league": "NHL",
+      "match": "New York Rangers vs New Jersey Devils",
+      "commence": "2026-12-08T00:10:00Z",
+      "market": "h2h",
+      "outcome": "New York Rangers",
+      "bookmaker": "Unibet (SE)",
+      "odds": 3.1,
+      "fair_odds": 2.685,
+      "true_prob_pct": 37.25,
+      "implied_prob_pct": 32.26,
+      "edge_pct": 15.48,
+      "kelly_stake_pct": 1.84,
+      "suggested_stake": 18.42,
+      "expected_value": 15.48,
+      "confidence": "ALTA",
+      "found_at": "2026-12-06T18:35:12.037400+00:00"
     }
   ]
 }
