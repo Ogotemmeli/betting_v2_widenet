@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-06 18:35 UTC",
-  "arbitrages_found": 25,
+  "timestamp": "2026-12-07 23:39 UTC",
+  "arbitrages_found": 29,
   "value_bets_found": 15,
   "by_sport": {
     "soccer": {
-      "arbs": 23,
+      "arbs": 29,
       "vbs": 0
     },
     "tennis": {
@@ -12,156 +12,156 @@
       "vbs": 0
     },
     "basketball": {
-      "arbs": 1,
-      "vbs": 8
+      "arbs": 0,
+      "vbs": 14
     },
     "hockey": {
-      "arbs": 1,
-      "vbs": 7
+      "arbs": 0,
+      "vbs": 1
     }
   },
-  "best_arb_margin": 1.677,
-  "best_value_edge": 22.19,
+  "best_arb_margin": 1.587,
+  "best_value_edge": 17.53,
   "arbitrages": [
     {
       "type": "ARBITRAGE",
-      "event_id": "5f1e91629baa58dae637cf7083427401",
+      "event_id": "8355d2b362515c39c6512b7ae68a9ee1",
       "sport": "soccer",
-      "league": "Bundesliga - Germany",
-      "match": "TSG Hoffenheim vs Bayern Munich",
-      "commence": "2026-12-13T16:30:00Z",
-      "market": "h2h",
-      "margin_pct": 1.677,
-      "implied_probability_sum": 0.98323,
-      "guaranteed_profit": 16.77,
-      "stakes": {
-        "Bayern Munich": {
-          "bookmaker": "1xBet",
-          "odds": 1.55,
-          "stake_pct": 65.62,
-          "stake_amount": 656.17
-        },
-        "Draw": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 5.5,
-          "stake_pct": 18.49,
-          "stake_amount": 184.92
-        },
-        "TSG Hoffenheim": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 6.4,
-          "stake_pct": 15.89,
-          "stake_amount": 158.92
-        }
-      },
-      "num_bookmakers_checked": 37,
-      "fresh_bookmakers": 37,
-      "found_at": "2026-12-06T18:35:12.006056+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "87632464088d5ba058a6778feb2dc1a7",
-      "sport": "soccer",
-      "league": "UEFA Champions League",
-      "match": "Bayern Munich vs Slavia Praha",
-      "commence": "2026-12-08T20:00:00Z",
+      "league": "Ligue 1 - France",
+      "match": "Paris Saint Germain vs Paris FC",
+      "commence": "2026-12-12T16:15:00Z",
       "market": "h2h",
       "margin_pct": 1.587,
       "implied_probability_sum": 0.98413,
       "guaranteed_profit": 15.87,
       "stakes": {
-        "Bayern Munich": {
-          "bookmaker": "GTbets",
-          "odds": 1.2,
-          "stake_pct": 84.68,
-          "stake_amount": 846.77
+        "Paris Saint Germain": {
+          "bookmaker": "LeoVegas (SE)",
+          "odds": 1.5,
+          "stake_pct": 67.74,
+          "stake_amount": 677.42
         },
-        "Slavia Praha": {
-          "bookmaker": "Nordic Bet",
-          "odds": 18.0,
-          "stake_pct": 5.65,
-          "stake_amount": 56.45
+        "Paris FC": {
+          "bookmaker": "Betfair",
+          "odds": 7.2,
+          "stake_pct": 14.11,
+          "stake_amount": 141.13
         },
         "Draw": {
           "bookmaker": "Betfair",
-          "odds": 10.5,
-          "stake_pct": 9.68,
-          "stake_amount": 96.77
+          "odds": 5.6,
+          "stake_pct": 18.15,
+          "stake_amount": 181.45
+        }
+      },
+      "num_bookmakers_checked": 40,
+      "fresh_bookmakers": 40,
+      "found_at": "2026-12-07T23:39:53.224392+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "fa2083aa036ed501e5e8290041f38046",
+      "sport": "soccer",
+      "league": "La Liga - Spain",
+      "match": "Deportivo La Coruña vs Athletic Bilbao",
+      "commence": "2026-12-13T15:15:00Z",
+      "market": "h2h",
+      "margin_pct": 1.308,
+      "implied_probability_sum": 0.98692,
+      "guaranteed_profit": 13.08,
+      "stakes": {
+        "Athletic Bilbao": {
+          "bookmaker": "1xBet",
+          "odds": 2.37,
+          "stake_pct": 42.75,
+          "stake_amount": 427.53
+        },
+        "Deportivo La Coruña": {
+          "bookmaker": "Matchbook",
+          "odds": 3.55,
+          "stake_pct": 28.54,
+          "stake_amount": 285.42
+        },
+        "Draw": {
+          "bookmaker": "Pinnacle",
+          "odds": 3.53,
+          "stake_pct": 28.7,
+          "stake_amount": 287.04
         }
       },
       "num_bookmakers_checked": 38,
       "fresh_bookmakers": 38,
-      "found_at": "2026-12-06T18:35:12.014130+00:00"
+      "found_at": "2026-12-07T23:39:53.217347+00:00"
     },
     {
       "type": "ARBITRAGE",
-      "event_id": "e0e928315b7daa85f25d40219a120598",
+      "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
       "sport": "soccer",
-      "league": "UEFA Europa League",
-      "match": "Real Sociedad vs Torreense",
-      "commence": "2026-12-10T20:00:00Z",
+      "league": "La Liga - Spain",
+      "match": "Elche CF vs Sevilla",
+      "commence": "2026-12-11T20:00:00Z",
       "market": "h2h",
-      "margin_pct": 1.468,
-      "implied_probability_sum": 0.98532,
-      "guaranteed_profit": 14.68,
+      "margin_pct": 1.264,
+      "implied_probability_sum": 0.98736,
+      "guaranteed_profit": 12.64,
       "stakes": {
-        "Torreense": {
-          "bookmaker": "Sky Bet",
-          "odds": 15.0,
-          "stake_pct": 6.77,
-          "stake_amount": 67.66
-        },
-        "Real Sociedad": {
-          "bookmaker": "1xBet",
-          "odds": 1.26,
-          "stake_pct": 80.55,
-          "stake_amount": 805.48
-        },
-        "Draw": {
-          "bookmaker": "Unibet (NL)",
-          "odds": 8.0,
-          "stake_pct": 12.69,
-          "stake_amount": 126.86
-        }
-      },
-      "num_bookmakers_checked": 35,
-      "fresh_bookmakers": 35,
-      "found_at": "2026-12-06T18:35:12.025891+00:00"
-    },
-    {
-      "type": "ARBITRAGE",
-      "event_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
-      "sport": "soccer",
-      "league": "Serie A - Italy",
-      "match": "AC Milan vs Parma",
-      "commence": "2026-12-06T19:45:00Z",
-      "market": "h2h",
-      "margin_pct": 1.327,
-      "implied_probability_sum": 0.98673,
-      "guaranteed_profit": 13.27,
-      "stakes": {
-        "AC Milan": {
-          "bookmaker": "1xBet",
-          "odds": 1.33,
-          "stake_pct": 76.2,
-          "stake_amount": 761.99
-        },
-        "Parma": {
-          "bookmaker": "Unibet (SE)",
-          "odds": 12.0,
-          "stake_pct": 8.45,
-          "stake_amount": 84.45
-        },
         "Draw": {
           "bookmaker": "Betfair",
-          "odds": 6.6,
-          "stake_pct": 15.36,
-          "stake_amount": 153.55
+          "odds": 3.6,
+          "stake_pct": 28.13,
+          "stake_amount": 281.33
+        },
+        "Sevilla": {
+          "bookmaker": "1xBet",
+          "odds": 2.24,
+          "stake_pct": 45.21,
+          "stake_amount": 452.14
+        },
+        "Elche CF": {
+          "bookmaker": "Betfair",
+          "odds": 3.8,
+          "stake_pct": 26.65,
+          "stake_amount": 266.53
         }
       },
-      "num_bookmakers_checked": 41,
-      "fresh_bookmakers": 41,
-      "found_at": "2026-12-06T18:35:11.992200+00:00"
+      "num_bookmakers_checked": 39,
+      "fresh_bookmakers": 39,
+      "found_at": "2026-12-07T23:39:53.215531+00:00"
+    },
+    {
+      "type": "ARBITRAGE",
+      "event_id": "801891db3ea7475f18fd0a6454759397",
+      "sport": "soccer",
+      "league": "EPL",
+      "match": "Fulham vs Brentford",
+      "commence": "2026-12-12T15:00:00Z",
+      "market": "h2h",
+      "margin_pct": 1.237,
+      "implied_probability_sum": 0.98763,
+      "guaranteed_profit": 12.37,
+      "stakes": {
+        "Fulham": {
+          "bookmaker": "Smarkets",
+          "odds": 3.2,
+          "stake_pct": 31.64,
+          "stake_amount": 316.41
+        },
+        "Brentford": {
+          "bookmaker": "1xBet",
+          "odds": 2.47,
+          "stake_pct": 40.99,
+          "stake_amount": 409.93
+        },
+        "Draw": {
+          "bookmaker": "Unibet (SE)",
+          "odds": 3.7,
+          "stake_pct": 27.37,
+          "stake_amount": 273.66
+        }
+      },
+      "num_bookmakers_checked": 42,
+      "fresh_bookmakers": 42,
+      "found_at": "2026-12-07T23:39:53.203936+00:00"
     },
     {
       "type": "ARBITRAGE",
@@ -171,32 +171,32 @@
       "match": "Real Betis vs Como",
       "commence": "2026-12-09T17:45:00Z",
       "market": "h2h",
-      "margin_pct": 1.147,
-      "implied_probability_sum": 0.98853,
-      "guaranteed_profit": 11.47,
+      "margin_pct": 1.21,
+      "implied_probability_sum": 0.9879,
+      "guaranteed_profit": 12.1,
       "stakes": {
+        "Real Betis": {
+          "bookmaker": "Betfair",
+          "odds": 2.76,
+          "stake_pct": 36.68,
+          "stake_amount": 366.76
+        },
         "Como": {
-          "bookmaker": "1xBet",
-          "odds": 2.54,
-          "stake_pct": 39.83,
-          "stake_amount": 398.27
+          "bookmaker": "Smarkets",
+          "odds": 2.62,
+          "stake_pct": 38.64,
+          "stake_amount": 386.35
         },
         "Draw": {
           "bookmaker": "Unibet (SE)",
-          "odds": 4.0,
-          "stake_pct": 25.29,
-          "stake_amount": 252.9
-        },
-        "Real Betis": {
-          "bookmaker": "Betfair",
-          "odds": 2.9,
-          "stake_pct": 34.88,
-          "stake_amount": 348.83
+          "odds": 4.1,
+          "stake_pct": 24.69,
+          "stake_amount": 246.89
         }
       },
-      "num_bookmakers_checked": 37,
-      "fresh_bookmakers": 37,
-      "found_at": "2026-12-06T18:35:12.015455+00:00"
+      "num_bookmakers_checked": 39,
+      "fresh_bookmakers": 39,
+      "found_at": "2026-12-07T23:39:53.230292+00:00"
     }
   ],
   "value_bets": [
@@ -209,17 +209,17 @@
       "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
       "outcome": "Beşiktaş J.K.",
-      "bookmaker": "Ladbrokes",
-      "odds": 4.0,
-      "fair_odds": 3.273,
-      "true_prob_pct": 30.55,
-      "implied_prob_pct": 25.0,
-      "edge_pct": 22.19,
-      "kelly_stake_pct": 1.85,
-      "suggested_stake": 18.49,
-      "expected_value": 22.19,
+      "bookmaker": "Nordic Bet",
+      "odds": 4.3,
+      "fair_odds": 3.659,
+      "true_prob_pct": 27.33,
+      "implied_prob_pct": 23.26,
+      "edge_pct": 17.53,
+      "kelly_stake_pct": 1.33,
+      "suggested_stake": 13.28,
+      "expected_value": 17.53,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.032375+00:00"
+      "found_at": "2026-12-07T23:39:53.242224+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -230,101 +230,17 @@
       "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
       "outcome": "Beşiktaş J.K.",
-      "bookmaker": "GTbets",
-      "odds": 3.95,
-      "fair_odds": 3.273,
-      "true_prob_pct": 30.55,
-      "implied_prob_pct": 25.32,
-      "edge_pct": 20.67,
-      "kelly_stake_pct": 1.75,
-      "suggested_stake": 17.51,
-      "expected_value": 20.67,
+      "bookmaker": "Betsson",
+      "odds": 4.3,
+      "fair_odds": 3.659,
+      "true_prob_pct": 27.33,
+      "implied_prob_pct": 23.26,
+      "edge_pct": 17.53,
+      "kelly_stake_pct": 1.33,
+      "suggested_stake": 13.28,
+      "expected_value": 17.53,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.032405+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "1af300143fbee13bca5263988e896a0a",
-      "sport": "basketball",
-      "league": "Basketball Euroleague",
-      "match": "Dubai Basketball vs Beşiktaş J.K.",
-      "commence": "2026-12-11T16:00:00Z",
-      "market": "h2h",
-      "outcome": "Beşiktaş J.K.",
-      "bookmaker": "1xBet",
-      "odds": 3.89,
-      "fair_odds": 3.273,
-      "true_prob_pct": 30.55,
-      "implied_prob_pct": 25.71,
-      "edge_pct": 18.83,
-      "kelly_stake_pct": 1.63,
-      "suggested_stake": 16.29,
-      "expected_value": 18.83,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.032384+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "573d9b8ae3e2f618032243b97266ea81",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Vancouver Canucks vs Washington Capitals",
-      "commence": "2026-12-08T02:10:00Z",
-      "market": "h2h",
-      "outcome": "Vancouver Canucks",
-      "bookmaker": "LeoVegas (SE)",
-      "odds": 4.8,
-      "fair_odds": 4.109,
-      "true_prob_pct": 24.34,
-      "implied_prob_pct": 20.83,
-      "edge_pct": 16.82,
-      "kelly_stake_pct": 1.11,
-      "suggested_stake": 11.06,
-      "expected_value": 16.82,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.037794+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "573d9b8ae3e2f618032243b97266ea81",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Vancouver Canucks vs Washington Capitals",
-      "commence": "2026-12-08T02:10:00Z",
-      "market": "h2h",
-      "outcome": "Vancouver Canucks",
-      "bookmaker": "Unibet (SE)",
-      "odds": 4.8,
-      "fair_odds": 4.109,
-      "true_prob_pct": 24.34,
-      "implied_prob_pct": 20.83,
-      "edge_pct": 16.82,
-      "kelly_stake_pct": 1.11,
-      "suggested_stake": 11.06,
-      "expected_value": 16.82,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.037801+00:00"
-    },
-    {
-      "type": "VALUE_BET",
-      "event_id": "1af300143fbee13bca5263988e896a0a",
-      "sport": "basketball",
-      "league": "Basketball Euroleague",
-      "match": "Dubai Basketball vs Beşiktaş J.K.",
-      "commence": "2026-12-11T16:00:00Z",
-      "market": "h2h",
-      "outcome": "Beşiktaş J.K.",
-      "bookmaker": "Marathon Bet",
-      "odds": 3.82,
-      "fair_odds": 3.273,
-      "true_prob_pct": 30.55,
-      "implied_prob_pct": 26.18,
-      "edge_pct": 16.7,
-      "kelly_stake_pct": 1.48,
-      "suggested_stake": 14.8,
-      "expected_value": 16.7,
-      "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.032412+00:00"
+      "found_at": "2026-12-07T23:39:53.242230+00:00"
     },
     {
       "type": "VALUE_BET",
@@ -336,79 +252,163 @@
       "market": "h2h",
       "outcome": "Beşiktaş J.K.",
       "bookmaker": "Unibet (UK)",
-      "odds": 3.8,
-      "fair_odds": 3.273,
-      "true_prob_pct": 30.55,
-      "implied_prob_pct": 26.32,
-      "edge_pct": 16.08,
-      "kelly_stake_pct": 1.44,
-      "suggested_stake": 14.36,
-      "expected_value": 16.08,
+      "odds": 4.25,
+      "fair_odds": 3.659,
+      "true_prob_pct": 27.33,
+      "implied_prob_pct": 23.53,
+      "edge_pct": 16.17,
+      "kelly_stake_pct": 1.24,
+      "suggested_stake": 12.43,
+      "expected_value": 16.17,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.032348+00:00"
+      "found_at": "2026-12-07T23:39:53.242178+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "573d9b8ae3e2f618032243b97266ea81",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "Vancouver Canucks vs Washington Capitals",
-      "commence": "2026-12-08T02:10:00Z",
+      "event_id": "1af300143fbee13bca5263988e896a0a",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Dubai Basketball vs Beşiktaş J.K.",
+      "commence": "2026-12-11T16:00:00Z",
       "market": "h2h",
-      "outcome": "Vancouver Canucks",
-      "bookmaker": "Unibet (NL)",
-      "odds": 4.75,
-      "fair_odds": 4.109,
-      "true_prob_pct": 24.34,
-      "implied_prob_pct": 21.05,
-      "edge_pct": 15.6,
-      "kelly_stake_pct": 1.04,
-      "suggested_stake": 10.4,
-      "expected_value": 15.6,
+      "outcome": "Beşiktaş J.K.",
+      "bookmaker": "Betway",
+      "odds": 4.25,
+      "fair_odds": 3.659,
+      "true_prob_pct": 27.33,
+      "implied_prob_pct": 23.53,
+      "edge_pct": 16.17,
+      "kelly_stake_pct": 1.24,
+      "suggested_stake": 12.43,
+      "expected_value": 16.17,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.037808+00:00"
+      "found_at": "2026-12-07T23:39:53.242235+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "9d93c623423eec36efdac5ce24a6d018",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "New York Rangers vs New Jersey Devils",
-      "commence": "2026-12-08T00:10:00Z",
+      "event_id": "0da8e11a74487a1863922177eb2253dd",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Hapoel Tel Aviv vs ASVEL Lyon Villeurbanne",
+      "commence": "2026-12-10T18:45:00Z",
       "market": "h2h",
-      "outcome": "New York Rangers",
-      "bookmaker": "LeoVegas (SE)",
-      "odds": 3.1,
-      "fair_odds": 2.685,
-      "true_prob_pct": 37.25,
-      "implied_prob_pct": 32.26,
-      "edge_pct": 15.48,
-      "kelly_stake_pct": 1.84,
-      "suggested_stake": 18.42,
-      "expected_value": 15.48,
+      "outcome": "ASVEL Lyon Villeurbanne",
+      "bookmaker": "888sport",
+      "odds": 4.5,
+      "fair_odds": 3.898,
+      "true_prob_pct": 25.66,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 15.45,
+      "kelly_stake_pct": 1.1,
+      "suggested_stake": 11.04,
+      "expected_value": 15.45,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.037392+00:00"
+      "found_at": "2026-12-07T23:39:53.241268+00:00"
     },
     {
       "type": "VALUE_BET",
-      "event_id": "9d93c623423eec36efdac5ce24a6d018",
-      "sport": "hockey",
-      "league": "NHL",
-      "match": "New York Rangers vs New Jersey Devils",
-      "commence": "2026-12-08T00:10:00Z",
+      "event_id": "0da8e11a74487a1863922177eb2253dd",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Hapoel Tel Aviv vs ASVEL Lyon Villeurbanne",
+      "commence": "2026-12-10T18:45:00Z",
       "market": "h2h",
-      "outcome": "New York Rangers",
-      "bookmaker": "Unibet (SE)",
-      "odds": 3.1,
-      "fair_odds": 2.685,
-      "true_prob_pct": 37.25,
-      "implied_prob_pct": 32.26,
-      "edge_pct": 15.48,
-      "kelly_stake_pct": 1.84,
-      "suggested_stake": 18.42,
-      "expected_value": 15.48,
+      "outcome": "ASVEL Lyon Villeurbanne",
+      "bookmaker": "William Hill",
+      "odds": 4.5,
+      "fair_odds": 3.898,
+      "true_prob_pct": 25.66,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 15.45,
+      "kelly_stake_pct": 1.1,
+      "suggested_stake": 11.04,
+      "expected_value": 15.45,
       "confidence": "ALTA",
-      "found_at": "2026-12-06T18:35:12.037400+00:00"
+      "found_at": "2026-12-07T23:39:53.241273+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "0da8e11a74487a1863922177eb2253dd",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Hapoel Tel Aviv vs ASVEL Lyon Villeurbanne",
+      "commence": "2026-12-10T18:45:00Z",
+      "market": "h2h",
+      "outcome": "ASVEL Lyon Villeurbanne",
+      "bookmaker": "BoyleSports",
+      "odds": 4.5,
+      "fair_odds": 3.898,
+      "true_prob_pct": 25.66,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 15.45,
+      "kelly_stake_pct": 1.1,
+      "suggested_stake": 11.04,
+      "expected_value": 15.45,
+      "confidence": "ALTA",
+      "found_at": "2026-12-07T23:39:53.241278+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "0da8e11a74487a1863922177eb2253dd",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Hapoel Tel Aviv vs ASVEL Lyon Villeurbanne",
+      "commence": "2026-12-10T18:45:00Z",
+      "market": "h2h",
+      "outcome": "ASVEL Lyon Villeurbanne",
+      "bookmaker": "Coolbet",
+      "odds": 4.5,
+      "fair_odds": 3.898,
+      "true_prob_pct": 25.66,
+      "implied_prob_pct": 22.22,
+      "edge_pct": 15.45,
+      "kelly_stake_pct": 1.1,
+      "suggested_stake": 11.04,
+      "expected_value": 15.45,
+      "confidence": "ALTA",
+      "found_at": "2026-12-07T23:39:53.241293+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "14507e7f008c4d7cab952aec7dc9d90c",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Fenerbahce SK vs Anadolu Efes",
+      "commence": "2026-12-10T17:45:00Z",
+      "market": "h2h",
+      "outcome": "Anadolu Efes",
+      "bookmaker": "Unibet (UK)",
+      "odds": 4.3,
+      "fair_odds": 3.8,
+      "true_prob_pct": 26.31,
+      "implied_prob_pct": 23.26,
+      "edge_pct": 13.15,
+      "kelly_stake_pct": 1.0,
+      "suggested_stake": 9.96,
+      "expected_value": 13.15,
+      "confidence": "ALTA",
+      "found_at": "2026-12-07T23:39:53.240778+00:00"
+    },
+    {
+      "type": "VALUE_BET",
+      "event_id": "14507e7f008c4d7cab952aec7dc9d90c",
+      "sport": "basketball",
+      "league": "Basketball Euroleague",
+      "match": "Fenerbahce SK vs Anadolu Efes",
+      "commence": "2026-12-10T17:45:00Z",
+      "market": "h2h",
+      "outcome": "Anadolu Efes",
+      "bookmaker": "Nordic Bet",
+      "odds": 4.3,
+      "fair_odds": 3.8,
+      "true_prob_pct": 26.31,
+      "implied_prob_pct": 23.26,
+      "edge_pct": 13.15,
+      "kelly_stake_pct": 1.0,
+      "suggested_stake": 9.96,
+      "expected_value": 13.15,
+      "confidence": "ALTA",
+      "found_at": "2026-12-07T23:39:53.240817+00:00"
     }
   ]
 }
